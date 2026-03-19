@@ -1,5 +1,6 @@
 import json
 from pathlib import Path
+from config.settings import OUTPUT_FILE
 
 
 def generate_report(valid_records: list[dict], invalid_records: list[dict], output_file: str) -> None:
@@ -21,5 +22,5 @@ if __name__ == "__main__":
     sample_valid = [{"song_title": "Blinding Lights"}]
     sample_invalid = [{"record": {"song_title": ""}, "errors": ["Missing song title"]}]
 
-    generate_report(sample_valid, sample_invalid, "data/processed/output.json")
+    generate_report(sample_valid, sample_invalid, OUTPUT_FILE)
     print("Report written to data/processed/output.json")

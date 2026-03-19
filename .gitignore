@@ -16,4 +16,4 @@ venv/
 Thumbs.db
 
 # Output Files
-src/data/processed
+data/processed
