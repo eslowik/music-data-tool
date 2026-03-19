@@ -1,9 +1,16 @@
+# PyCharm / IntelliJ
+.idea/
+*.iml
+
+# Python
 __pycache__/
 *.pyc
-.venv/
+*.pyo
+
+# Virtual environments
 venv/
-.env
-data/processed/output.json
+.env/
+
+# OS junk
 .DS_Store
-.vscode/
-.idea/
+Thumbs.db
